@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashok Reddy Seelam — Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#top" class="logo">AR<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Hyderabad, India — Open to work</p>
+          <h1>I build interfaces on top of data,<br>not just charts about it.</h1>
+          <p class="hero-sub">Full-stack developer with an AI &amp; ML background. I write the HTML, CSS and JavaScript that let people actually use a model — not just read about one.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">See my work</a>
+            <a href="mailto:seelamashokreddy64@gmail.com" class="btn btn-ghost">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-hidden="true">
+          <div class="panel-window">
+            <div class="panel-dots"><span></span><span></span><span></span></div>
+            <pre class="panel-code"><code>&lt;section class="risk-form"&gt;
+  &lt;input name="glucose" /&gt;
+  &lt;input name="bp" /&gt;
+  &lt;button&gt;Check risk&lt;/button&gt;
+&lt;/section&gt;
+
+.risk-form {
+  display: grid;
+  gap: 0.75rem;
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <h2 class="section-title"><span class="num">01</span> About</h2>
+        <div class="about-text">
+          <p>I'm a B.Tech Computer Science (AI &amp; ML) graduate from Malla Reddy University, Hyderabad. Most of my coursework lived in Python and Scikit-learn, but the part I kept coming back to was the last mile — the form someone actually fills in, the page that actually shows them their result.</p>
+          <p>That pulled me toward front-end work: HTML and CSS for structure and layout, JavaScript for the logic that makes a page respond, and enough back-end knowledge to know what the interface is talking to. I like small, well-built things more than big, half-built ones.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="container">
+        <h2 class="section-title"><span class="num">02</span> Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Front-end</h3>
+            <p>HTML5, CSS3 (Flexbox, Grid, media queries), JavaScript (DOM, form validation), React</p>
+          </div>
+          <div class="skill-card">
+            <h3>Back-end &amp; data</h3>
+            <p>Node.js, Python, MySQL, MongoDB</p>
+          </div>
+          <div class="skill-card">
+            <h3>ML &amp; analysis</h3>
+            <p>Scikit-learn, Pandas, NumPy — regression, classification, model evaluation</p>
+          </div>
+          <div class="skill-card">
+            <h3>Tools</h3>
+            <p>Git &amp; GitHub, AWS fundamentals, code review, debugging</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2 class="section-title"><span class="num">03</span> Projects</h2>
+
+        <article class="project-row">
+          <div class="project-info">
+            <h3>This portfolio site</h3>
+            <p>The page you're looking at. Hand-built with semantic HTML5, a CSS Grid/Flexbox layout, a mobile nav toggle, and a design system driven entirely by CSS custom properties — no framework.</p>
+            <ul class="tag-list">
+              <li>HTML5</li><li>CSS3</li><li>Vanilla JS</li><li>Responsive</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-row">
+          <div class="project-info">
+            <h3>Disease Insight — risk-check interface</h3>
+            <p>Built the front-end for a multi-disease prediction tool: a real-time input form for patient health data and an instant results view, wired up to a Python model back end trained on four classifiers (Logistic Regression, Decision Trees, Random Forest, SVM).</p>
+            <ul class="tag-list">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-row">
+          <div class="project-info">
+            <h3>House Price Prediction</h3>
+            <p>A regression model on 10,000+ property records, reaching an R² of 0.91 and cutting prediction error by 15% versus baseline through feature engineering.</p>
+            <ul class="tag-list">
+              <li>Python</li><li>Scikit-learn</li><li>Pandas</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-inner">
+        <h2 class="section-title"><span class="num">04</span> Contact</h2>
+        <p>Looking for an entry-level front-end or full-stack role in Hyderabad or remote. Reach out — I reply fast.</p>
+        <div class="contact-links">
+          <a href="mailto:seelamashokreddy64@gmail.com">seelamashokreddy64@gmail.com</a>
+          <a href="tel:9347079623">9347079623</a>
+          <a href="https://www.linkedin.com/in/seelam-ashok-reddy-0a3b7b29a" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Ashok Reddy Seelam. Built from scratch with HTML &amp; CSS.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
